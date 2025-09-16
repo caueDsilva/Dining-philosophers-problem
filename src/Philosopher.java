@@ -1,6 +1,6 @@
 public class Philosopher {
 
-    private final String name;
+    private String name;
     private final Garfo garfoEsquerdo;
     private final Garfo garfoDireito;
 
